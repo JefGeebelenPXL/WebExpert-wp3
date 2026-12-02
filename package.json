@@ -36,6 +36,7 @@
     "prettier": "npx prettier \"**/*.js\" --write",
     "mocha": "cross-env NODE_ENV=test mocha test/ --recursive --exit",
     "test": "npm run mocha",
+    "coverage": "c8 --reporter=text --include=src npm run mocha",
     "bundle:client": "npm pack --pack-destination ./public"
   },
   "dependencies": {
@@ -61,6 +62,7 @@
     "@feathersjs/cli": "^5.0.52",
     "@feathersjs/rest-client": "^5.0.51",
     "axios": "^1.20.0",
+    "c8": "^12.0.0",
     "cross-env": "^10.1.0",
     "mocha": "^12.0.1",
     "nodemon": "^3.1.14",
