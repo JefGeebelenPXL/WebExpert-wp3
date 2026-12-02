@@ -9,5 +9,26 @@
     "default": 10,
     "max": 50
   },
-  "mongodb": "mongodb://admin:secret@localhost:27017/wp3?authSource=admin"
+  "mongodb": "mongodb://admin:secret@localhost:27017/wp3?authSource=admin",
+  "authentication": {
+    "entity": "user",
+    "service": "users",
+    "secret": "ZgVRxIJMo5FcxRs+EP5VmdHlXc3SjUC2",
+    "authStrategies": [
+      "jwt",
+      "local"
+    ],
+    "jwtOptions": {
+      "header": {
+        "typ": "access"
+      },
+      "audience": "https://yourdomain.com",
+      "algorithm": "HS256",
+      "expiresIn": "1d"
+    },
+    "local": {
+      "usernameField": "email",
+      "passwordField": "password"
+    }
+  }
 }
